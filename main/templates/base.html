@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}Store Feedback{% endblock %}</title>
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family:Arial,sans-serif;
+            background: url("{% static 'images/bulb.jpg' %}") no-repeat center center fixed;
+            background-size:cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+        .form-container,.content{
+            background:white;
+            padding:20px 30px;
+            border-radius:10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            width:300px;
+            text-align:center;
+        }
+        input,textarea,button{
+            width:100%;
+            padding:10px;
+            margin-top:10px;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+        textarea{
+            resize:none;
+        }
+        button{
+            cursor:pointer;
+            border:none;
+        }
+        a{
+            display:inline-block;
+            margin-top:15px;
+            padding:10px 20px;
+            background-color:blue;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+        a:hover{
+            background-color:blue;
+        }
+        {% block extra_styles %}{% endblock %}
+    </style>
+</head>
+<body>
+    {% block content %}{% endblock %}
+</body>
+</html>
